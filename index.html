@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Transformation & GenAI Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav">
+    <div class="logo">NexPhase</div>
+    <nav>
+      <a href="services.html">Services</a>
+      <a href="industries.html">Industries</a>
+      <a href="tech.html">Tech</a>
+      <a href="process.html">Process</a>
+      <a href="contact.html" class="pill primary">Book a call</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Digital transformation · GenAI · AI Agents</p>
+        <h1>Build AI-native products and transform your enterprise.</h1>
+        <p class="lede">GenAI software, AI agents, and digital transformation for retail, manufacturing, transport, and healthcare.</p>
+        <div class="cta-row">
+          <a class="pill primary" href="#contact">Book a discovery call</a>
+          <a class="pill ghost" href="#industries">See industry playbooks</a>
+        </div>
+        <div class="metrics">
+          <div><span class="metric" data-target="30">0</span><small>% faster delivery</small></div>
+          <div><span class="metric" data-target="99.9">0</span><small>% uptime on managed ops</small></div>
+          <div><span class="metric" data-target="40">0</span><small>% cost efficiency</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orb"></div>
+        <div class="graph">
+          <div class="node">LLM</div>
+          <div class="node">RAG</div>
+          <div class="node">Agents</div>
+          <div class="node">APIs</div>
+          <div class="node">Data</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cards" id="services">
+      <div class="section-head">
+        <p class="eyebrow">What we do</p>
+        <h2>Services built for AI-first businesses</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>GenAI Software Development</h3>
+          <p>Custom LLM apps, RAG pipelines, safety/guardrails, evals & observability.</p>
+          <button class="more" data-modal="modal-genai">View details</button>
+        </article>
+        <article class="card">
+          <h3>AI Agent Development</h3>
+          <p>Workflow agents, tool orchestration, multi-agent systems with safety and cost control.</p>
+          <button class="more" data-modal="modal-agent">View details</button>
+        </article>
+        <article class="card">
+          <h3>GenAI Strategy & Consultancy</h3>
+          <p>Use-case discovery, ROI modeling, data/readiness, governance, vendor fit.</p>
+          <button class="more" data-modal="modal-strategy">View details</button>
+        </article>
+        <article class="card">
+          <h3>Digital Transformation</h3>
+          <p>Modernize stacks, cloud, event-driven/data platforms, integration.</p>
+          <button class="more" data-modal="modal-transform">View details</button>
+        </article>
+        <article class="card">
+          <h3>Commerce</h3>
+          <p>Personalized storefronts, recommendations, pricing engines, customer service bots.</p>
+          <button class="more" data-modal="modal-commerce">View details</button>
+        </article>
+        <article class="card">
+          <h3>Data Analytics & AI</h3>
+          <p>Data lakes/warehouses, feature stores, MLOps, BI.</p>
+          <button class="more" data-modal="modal-data">View details</button>
+        </article>
+        <article class="card">
+          <h3>Mobile & Web Development</h3>
+          <p>Cross-platform React Native, Angular web, perf & accessibility.</p>
+          <button class="more" data-modal="modal-mobile">View details</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="industries">
+      <div class="section-head">
+        <p class="eyebrow">Industries</p>
+        <h2>Impact across your sector</h2>
+      </div>
+      <div class="tabs">
+        <button class="tab active" data-tab="retail">Retail</button>
+        <button class="tab" data-tab="manufacturing">Manufacturing</button>
+        <button class="tab" data-tab="transport">Transport</button>
+        <button class="tab" data-tab="healthcare">Healthcare</button>
+      </div>
+      <div class="tab-panels">
+        <div class="panel active" id="retail">
+          <ul>
+            <li>Personalized shopping, demand forecasting, service automation.</li>
+            <li>Case: 30% faster support; 15% conversion lift via tailored flows.</li>
+          </ul>
+        </div>
+        <div class="panel" id="manufacturing">
+          <ul>
+            <li>Predictive maintenance, quality vision, supply chain planning.</li>
+            <li>Case: 20% downtime reduction with sensor + LLM maintenance copilots.</li>
+          </ul>
+        </div>
+        <div class="panel" id="transport">
+          <ul>
+            <li>Route optimization, fleet telemetry, incident response.</li>
+            <li>Case: 12% fuel savings via dynamic routing agents.</li>
+          </ul>
+        </div>
+        <div class="panel" id="healthcare">
+          <ul>
+            <li>Clinical assistants, claims automation, patient engagement.</li>
+            <li>Case: 25% admin time reduction; compliance-first data handling.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tech">
+      <div class="section-head">
+        <p class="eyebrow">Technology</p>
+        <h2>Built with the right stack</h2>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-pill">React Native</div>
+        <div class="tech-pill">Angular</div>
+        <div class="tech-pill">Rust</div>
+        <div class="tech-pill">Golang</div>
+      </div>
+      <div class="tech-cards">
+        <article class="card ghost">
+          <h3>React Native</h3>
+          <p>Cross-platform apps with native modules for sensors, payments, and offline-first flows.</p>
+        </article>
+        <article class="card ghost">
+          <h3>Angular</h3>
+          <p>Enterprise portals and design systems with strong typing and accessibility baked in.</p>
+        </article>
+        <article class="card ghost">
+          <h3>Rust</h3>
+          <p>Safety-critical, high-performance services for data/edge and inference runtimes.</p>
+        </article>
+        <article class="card ghost">
+          <h3>Golang</h3>
+          <p>Cloud-native microservices, APIs, and concurrency-heavy workloads.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="section-head">
+        <p class="eyebrow">How we deliver</p>
+        <h2>Discover → Design → Build → Operate</h2>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <h4>Discover</h4>
+          <p>Workshops, value mapping, use-case discovery, ROI modeling.</p>
+        </div>
+        <div class="step">
+          <h4>Design</h4>
+          <p>Solution and data architecture, UX flows, safety and governance.</p>
+        </div>
+        <div class="step">
+          <h4>Build</h4>
+          <p>Sprints, CI/CD, infra-as-code, QA, cost/perf tuning.</p>
+        </div>
+        <div class="step">
+          <h4>Operate</h4>
+          <p>SLOs, monitoring, A/B tests, observability for LLMs and agents.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow">Book a discovery call</p>
+          <h2>Tell us about your next move</h2>
+          <p>We’ll respond within one business day with a tailored plan.</p>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@company.com" required />
+          </label>
+          <label>
+            Company
+            <input type="text" placeholder="Company name" />
+          </label>
+          <label>
+            Industry
+            <select>
+              <option>Retail</option>
+              <option>Manufacturing</option>
+              <option>Transport</option>
+              <option>Healthcare</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>
+            What do you want to build?
+            <textarea placeholder="GenAI app, agent, transformation..." rows="3"></textarea>
+          </label>
+          <button type="submit" class="pill primary full">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal-genai">
+    <div class="modal-content">
+      <button class="close">×</button>
+      <h3>GenAI Software Development</h3>
+      <ul>
+        <li>RAG pipelines with vector search and safety filters.</li>
+        <li>Guardrails, evals, observability, and cost controls.</li>
+        <li>Domain-tuned models and workflow automation.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="modal" id="modal-agent">
+    <div class="modal-content">
+      <button class="close">×</button>
+      <h3>AI Agent Development</h3>
+      <ul>
+        <li>Workflow and multi-agent systems with tool orchestration.</li>
+        <li>Safety-first execution, audit trails, and human-in-loop.</li>
+        <li>Routing, memory, and analytics for continuous improvement.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="modal" id="modal-strategy">
+    <div class="modal-content">
+      <button class="close">×</button>
+      <h3>GenAI Strategy & Consultancy</h3>
+      <ul>
+        <li>Use-case discovery, ROI modeling, and readiness assessments.</li>
+        <li>Data, governance, and risk frameworks.</li>
+        <li>Vendor fit and roadmap definition.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="modal" id="modal-transform">
+    <div class="modal-content">
+      <button class="close">×</button>
+      <h3>Digital Transformation</h3>
+      <ul>
+        <li>Cloud, integration, event-driven and data platforms.</li>
+        <li>Modernize legacy apps with APIs and modular frontends.</li>
+        <li>Reliability, security, and cost optimization.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="modal" id="modal-commerce">
+    <div class="modal-content">
+      <button class="close">×</button>
+      <h3>Commerce</h3>
+      <ul>
+        <li>Personalized storefronts, recommendations, and pricing engines.</li>
+        <li>Customer service bots and post-purchase automation.</li>
+        <li>Analytics for merchandising and promotions.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="modal" id="modal-data">
+    <div class="modal-content">
+      <button class="close">×</button>
+      <h3>Data Analytics & AI</h3>
+      <ul>
+        <li>Data lakes/warehouses, feature stores, and MLOps.</li>
+        <li>BI dashboards and decision intelligence.</li>
+        <li>Streaming data for real-time insights.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="modal" id="modal-mobile">
+    <div class="modal-content">
+      <button class="close">×</button>
+      <h3>Mobile & Web Development</h3>
+      <ul>
+        <li>React Native apps with native modules.</li>
+        <li>Angular web portals and design systems.</li>
+        <li>Performance, accessibility, and secure delivery.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="logo">NexPhase</div>
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#industries">Industries</a>
+      <a href="#tech">Tech</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p>© 2025 NexPhase Digital. Built for AI-first enterprises.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

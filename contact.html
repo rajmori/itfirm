@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Call · NexPhase Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav">
+    <div class="logo">NexPhase</div>
+    <nav>
+      <a href="services.html">Services</a>
+      <a href="industries.html">Industries</a>
+      <a href="tech.html">Tech</a>
+      <a href="process.html">Process</a>
+      <a href="contact.html" class="pill primary">Book a call</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Book a discovery call</p>
+        <h1>Tell us about your next move.</h1>
+        <p class="lede">We’ll reply within one business day with a tailored approach and timeline.</p>
+      </div>
+      <div class="hero-visual">
+        <div class="orb"></div>
+        <div class="graph">
+          <div class="node">Goals</div>
+          <div class="node">KPI</div>
+          <div class="node">Roadmap</div>
+          <div class="node">Launch</div>
+          <div class="node">Operate</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow">Let’s talk</p>
+          <h2>Share your details</h2>
+          <p>We’ll schedule a 30-minute session to align on scope and outcomes.</p>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@company.com" required />
+          </label>
+          <label>
+            Company
+            <input type="text" placeholder="Company name" />
+          </label>
+          <label>
+            Industry
+            <select>
+              <option>Retail</option>
+              <option>Manufacturing</option>
+              <option>Transport</option>
+              <option>Healthcare</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>
+            What do you want to build?
+            <textarea placeholder="GenAI app, agent, transformation..." rows="3"></textarea>
+          </label>
+          <button type="submit" class="pill primary full">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="logo">NexPhase</div>
+    <div class="footer-links">
+      <a href="services.html">Services</a>
+      <a href="industries.html">Industries</a>
+      <a href="tech.html">Tech</a>
+      <a href="process.html">Process</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <p>© 2025 NexPhase Digital. Built for AI-first enterprises.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
